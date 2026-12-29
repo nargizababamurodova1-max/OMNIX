@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMNIX — Digital Experience</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#080a12;
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header{
+  height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 8%;
+  border-bottom:1px solid #242638;
+}
+.logo{font-size:29px;font-weight:900;letter-spacing:3px}
+.logo span{color:#8b75ff}
+nav a{
+  color:#aaa;text-decoration:none;
+  margin-left:25px;font-size:14px;
+}
+.hero{
+  min-height:75vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+  background:radial-gradient(ellipse at center,#24204b 0%,#080a12 65%);
+}
+.tag{
+  color:#a99aff;
+  border:1px solid #55458f;
+  padding:10px 18px;
+  border-radius:30px;
+  font-size:12px;
+  letter-spacing:2px;
+}
+h1{
+  font-size:clamp(55px,12vw,105px);
+  margin:28px 0;
+  letter-spacing:-5px;
+}
+h1 span{
+  background:linear-gradient(90deg,#9a82ff,#50d9ff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.hero p{
+  color:#aaa;
+  max-width:520px;
+  line-height:1.8;
+  font-size:16px;
+}
+.btn{
+  margin-top:35px;
+  padding:16px 32px;
+  border:0;
+  border-radius:10px;
+  background:linear-gradient(90deg,#7859ff,#4d9cff);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+section{
+  padding:75px 8%;
+  text-align:center;
+}
+h2{font-size:35px;margin-bottom:18px}
+.desc{color:#999;margin-bottom:35px}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:#111522;
+  border:1px solid #252b40;
+  padding:35px 22px;
+  border-radius:18px;
+  text-align:left;
+}
+.card h3{margin:15px 0}
+.card p{color:#999;line-height:1.7;font-size:14px}
+footer{
+  border-top:1px solid #252638;
+  padding:30px;
+  text-align:center;
+  color:#777;
+}
+@media(max-width:600px){
+  header{padding:0 5%}
+  nav a{margin-left:10px;font-size:12px}
+  h1{letter-spacing:-3px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OMNI<span>X</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tag">THE FUTURE STARTS HERE</div>
+  <h1>Think <span>Beyond.</span></h1>
+  <p>
+    Welcome to OMNIX. Discover a new digital
+    experience built for creativity, innovation
+    and the future of technology.
+  </p>
+  <button class="btn" onclick="explore()">
+    Explore OMNIX →
+  </button>
+</section>
+
+<section id="about">
+  <h2>About OMNIX</h2>
+  <p class="desc">A new vision of the digital world.</p>
+  <p style="color:#aaa;line-height:1.8">
+    OMNIX is a modern digital platform designed
+    to bring innovation and technology together.
+  </p>
+</section>
+
+<section id="services">
+  <h2>What We Offer</h2>
+  <p class="desc">Built for a better digital future.</p>
+  <div class="cards">
+    <div class="card">
+      <div>✦</div>
+      <h3>Innovation</h3>
+      <p>Discover new ideas and digital possibilities.</p>
+    </div>
+    <div class="card">
+      <div>◈</div>
+      <h3>Technology</h3>
+      <p>Experience modern technology and solutions.</p>
+    </div>
+    <div class="card">
+      <div>◎</div>
+      <h3>Experience</h3>
+      <p>A simple and elegant digital experience.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  © 2026 OMNIX. All rights reserved.
+</footer>
+
+<script>
+function explore(){
+  document.getElementById("services")
+    .scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
